@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T08:54:32.256013+00:00",
+  "updated_at": "2026-11-29T08:44:09.708842+00:00",
   "items": [
     {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -98,18 +98,6 @@
       "category": "industry"
     },
     {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "publishedAt": "2026-11-24T13:07:53+00:00",
-      "source": {
-        "name": "Google DeepMind 官方博客"
-      },
-      "links": {
-        "original": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
-      },
-      "category": "industry"
-    },
-    {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
       "publishedAt": "2026-11-24T13:00:00+00:00",
@@ -182,18 +170,6 @@
       "category": "industry"
     },
     {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "publishedAt": "2026-11-23T16:59:40+00:00",
-      "source": {
-        "name": "Google DeepMind 官方博客"
-      },
-      "links": {
-        "original": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-      },
-      "category": "industry"
-    },
-    {
       "title": "Connected intelligence for in-house legal",
       "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
       "publishedAt": "2026-11-23T08:00:00+00:00",
@@ -228,20 +204,10 @@
         "original": "https://huggingface.co/blog/agentic-evals"
       },
       "category": "industry"
-    },
-    {
-      "title": "Perplexity and Intelligence",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "publishedAt": "2026-11-22T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/perplexity-and-intelligence"
-      },
-      "category": "industry"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Google DeepMind 官方博客：ParseError"
+  ],
   "provider": "official-rss"
 }
