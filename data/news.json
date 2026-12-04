@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-02T22:42:23.181874+00:00",
+  "updated_at": "2026-12-04T01:58:46.159323+00:00",
   "items": [
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "",
+      "publishedAt": "2026-12-03T15:55:32+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/allenai/molmo3"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "publishedAt": "2026-12-03T14:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/intuit"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "publishedAt": "2026-12-03T12:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/how-we-measure-alignment"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/pillsbury"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "",
+      "publishedAt": "2026-12-03T05:01:31+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+      },
+      "category": "industry"
+    },
     {
       "title": "The demand for frontier intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -10,6 +70,18 @@
       },
       "links": {
         "original": "https://openai.com/index/the-demand-for-frontier-intelligence"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "publishedAt": "2026-12-02T20:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/leave-a-nest"
       },
       "category": "industry"
     },
@@ -26,18 +98,6 @@
       "category": "industry"
     },
     {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "summary": "",
-      "publishedAt": "2026-12-02T15:59:23+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/allenai/molmoweb2"
-      },
-      "category": "industry"
-    },
-    {
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "summary": "",
       "publishedAt": "2026-12-02T15:06:47+00:00",
@@ -50,6 +110,18 @@
       "category": "industry"
     },
     {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+      },
+      "category": "industry"
+    },
+    {
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
       "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
       "publishedAt": "2026-12-02T01:05:00+00:00",
@@ -58,6 +130,30 @@
       },
       "links": {
         "original": "https://openai.com/index/expanding-our-salesforce-partnership"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/godaddy"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/momentic"
       },
       "category": "industry"
     },
@@ -242,38 +338,14 @@
       "category": "industry"
     },
     {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "title": "Evaluating agents entirely on the Hub",
       "summary": "",
-      "publishedAt": "2026-11-27T00:00:00+00:00",
+      "publishedAt": "2026-11-28T00:00:00+00:00",
       "source": {
         "name": "Hugging Face 官方博客"
       },
       "links": {
-        "original": "https://huggingface.co/blog/video-trainium3"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "",
-      "publishedAt": "2026-11-26T11:37:17+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "summary": "",
-      "publishedAt": "2026-11-26T00:00:00+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/training-swarms"
+        "original": "https://huggingface.co/blog/agent-evals-on-the-hub"
       },
       "category": "industry"
     }
