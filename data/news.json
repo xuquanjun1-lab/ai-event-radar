@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-04T01:58:46.159323+00:00",
+  "updated_at": "2026-12-05T09:00:17.392510+00:00",
   "items": [
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "publishedAt": "2026-12-04T16:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/expanding-ai-access-california-government"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "",
+      "publishedAt": "2026-12-04T15:30:06+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/qwen4"
+      },
+      "category": "industry"
+    },
     {
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "summary": "",
@@ -182,30 +230,6 @@
       "category": "industry"
     },
     {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary": "",
-      "publishedAt": "2026-12-01T17:01:46+00:00",
-      "source": {
-        "name": "Google DeepMind 官方博客"
-      },
-      "links": {
-        "original": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "publishedAt": "2026-12-01T16:58:29+00:00",
-      "source": {
-        "name": "Google DeepMind 官方博客"
-      },
-      "links": {
-        "original": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-      },
-      "category": "industry"
-    },
-    {
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
       "publishedAt": "2026-12-01T16:30:00+00:00",
@@ -336,20 +360,10 @@
         "original": "https://openai.com/business/customer-stories/smart-biz-it-dots"
       },
       "category": "industry"
-    },
-    {
-      "title": "Evaluating agents entirely on the Hub",
-      "summary": "",
-      "publishedAt": "2026-11-28T00:00:00+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/agent-evals-on-the-hub"
-      },
-      "category": "industry"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Google DeepMind 官方博客：ParseError"
+  ],
   "provider": "official-rss"
 }
