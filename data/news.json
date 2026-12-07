@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:50:56.106381+00:00",
+  "updated_at": "2026-12-07T09:49:01.235771+00:00",
   "items": [
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -334,30 +334,6 @@
       },
       "links": {
         "original": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "publishedAt": "2026-11-30T08:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/business/customer-stories/netomi-2026"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "publishedAt": "2026-11-30T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/people-must-remain-in-control-of-the-future"
       },
       "category": "industry"
     }
