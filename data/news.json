@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-08T11:51:31.103833+00:00",
+  "updated_at": "2026-12-09T12:44:48.633419+00:00",
   "items": [
+    {
+      "title": "Secure your repository in two minutes with gh secure",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "publishedAt": "2026-12-08T20:06:26+00:00",
+      "source": {
+        "name": "GitHub AI & ML 官方博客"
+      },
+      "links": {
+        "original": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "summary": "",
+      "publishedAt": "2026-12-08T20:06:21+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/allenai/specter3"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "publishedAt": "2026-12-08T18:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/vulnerability-response-with-ai"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "publishedAt": "2026-12-08T05:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/millennium-expands-openai-access"
+      },
+      "category": "industry"
+    },
     {
       "title": "Post-quantum SSH on the Hub",
       "summary": "",
@@ -94,18 +154,6 @@
       },
       "links": {
         "original": "https://huggingface.co/blog/qwen4"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary": "",
-      "publishedAt": "2026-12-03T15:55:32+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/allenai/molmo3"
       },
       "category": "industry"
     },
@@ -204,128 +252,10 @@
         "original": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
       },
       "category": "industry"
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/joint-statement-post-quantum-cryptography"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "publishedAt": "2026-12-02T01:05:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/expanding-our-salesforce-partnership"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/business/customer-stories/godaddy"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Momentic builds software tests that adapt as products change",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/business/customer-stories/momentic"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "summary": "",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/voice-code-bench"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary": "",
-      "publishedAt": "2026-12-01T17:01:46+00:00",
-      "source": {
-        "name": "Google DeepMind 官方博客"
-      },
-      "links": {
-        "original": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "publishedAt": "2026-12-01T16:58:29+00:00",
-      "source": {
-        "name": "Google DeepMind 官方博客"
-      },
-      "links": {
-        "original": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "publishedAt": "2026-12-01T16:30:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/openai-aws-reinvent-2026"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "summary": "",
-      "publishedAt": "2026-12-01T15:50:26+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
-      },
-      "category": "industry"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Google DeepMind 官方博客：ParseError"
+  ],
   "provider": "official-rss"
 }
