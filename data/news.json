@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-10T15:21:55.749274+00:00",
+  "updated_at": "2026-12-11T16:22:34.716863+00:00",
   "items": [
+    {
+      "title": "Easing power grid congestion",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "publishedAt": "2026-12-11T14:59:34+00:00",
+      "source": {
+        "name": "Google DeepMind 官方博客"
+      },
+      "links": {
+        "original": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "summary": "",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/training-swarms-part-2"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "summary": "",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/hf-s3ream"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Update on the May 2026 GitHub security incident",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+      "publishedAt": "2026-12-10T22:01:44+00:00",
+      "source": {
+        "name": "GitHub AI & ML 官方博客"
+      },
+      "links": {
+        "original": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "",
+      "publishedAt": "2026-12-10T19:15:09+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "",
+      "publishedAt": "2026-12-10T17:06:40+00:00",
+      "source": {
+        "name": "Google DeepMind 官方博客"
+      },
+      "links": {
+        "original": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+      },
+      "category": "industry"
+    },
     {
       "title": "Training the next Olmo with Google Cloud TPUs",
       "summary": "",
@@ -50,6 +122,18 @@
       "category": "industry"
     },
     {
+      "title": "Additional privacy information for Australian users",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "publishedAt": "2026-12-10T12:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/policies/au-privacy-information"
+      },
+      "category": "industry"
+    },
+    {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "summary": "",
       "publishedAt": "2026-12-10T09:18:08+00:00",
@@ -62,6 +146,18 @@
       "category": "industry"
     },
     {
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+      },
+      "category": "industry"
+    },
+    {
       "title": "GitHub availability report: November 2026",
       "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
       "publishedAt": "2026-12-10T01:36:41+00:00",
@@ -70,6 +166,30 @@
       },
       "links": {
         "original": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "summary": "",
+      "publishedAt": "2026-12-10T00:00:00+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/phonon-15-languages"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Accelerating Color’s beta development with open models",
+      "summary": "",
+      "publishedAt": "2026-12-10T00:00:00+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/color-speech"
       },
       "category": "industry"
     },
@@ -238,102 +358,6 @@
       },
       "links": {
         "original": "https://openai.com/index/millennium-expands-openai-access"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Post-quantum SSH on the Hub",
-      "summary": "",
-      "publishedAt": "2026-12-08T00:00:00+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/ssh-post-quantum"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
-      "publishedAt": "2026-12-07T16:54:29+00:00",
-      "source": {
-        "name": "GitHub AI & ML 官方博客"
-      },
-      "links": {
-        "original": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "summary": "",
-      "publishedAt": "2026-12-07T00:00:00+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/harness-adapters-for-all"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "publishedAt": "2026-12-05T09:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "publishedAt": "2026-12-04T16:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/expanding-ai-access-california-government"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "summary": "",
-      "publishedAt": "2026-12-04T15:30:06+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "publishedAt": "2026-12-04T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "",
-      "publishedAt": "2026-12-04T00:00:00+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/qwen4"
       },
       "category": "industry"
     }
