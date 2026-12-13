@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:34:54.722716+00:00",
+  "updated_at": "2026-12-13T14:25:43.258836+00:00",
   "items": [
     {
       "title": "Introducing GPT‑6.3 Astra",
@@ -10,6 +10,18 @@
       },
       "links": {
         "original": "https://openai.com/index/introducing-gpt-6-3-astra"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Easing power grid congestion",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "publishedAt": "2026-12-11T14:59:34+00:00",
+      "source": {
+        "name": "Google DeepMind 官方博客"
+      },
+      "links": {
+        "original": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
       },
       "category": "industry"
     },
@@ -74,6 +86,18 @@
       "category": "industry"
     },
     {
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "",
+      "publishedAt": "2026-12-10T17:06:40+00:00",
+      "source": {
+        "name": "Google DeepMind 官方博客"
+      },
+      "links": {
+        "original": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+      },
+      "category": "industry"
+    },
+    {
       "title": "Training the next Olmo with Google Cloud TPUs",
       "summary": "",
       "publishedAt": "2026-12-10T15:05:52+00:00",
@@ -106,6 +130,18 @@
       },
       "links": {
         "original": "https://openai.com/index/honoring-human-rights-defenders"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "publishedAt": "2026-12-10T13:59:25+00:00",
+      "source": {
+        "name": "Google DeepMind 官方博客"
+      },
+      "links": {
+        "original": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
       },
       "category": "industry"
     },
@@ -314,56 +350,18 @@
       "category": "industry"
     },
     {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "publishedAt": "2026-12-08T08:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "publishedAt": "2026-12-08T05:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/millennium-expands-openai-access"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Post-quantum SSH on the Hub",
+      "title": "Nano Banana 3 brings precise creative control to your images",
       "summary": "",
-      "publishedAt": "2026-12-08T00:00:00+00:00",
+      "publishedAt": "2026-12-08T14:20:38+00:00",
       "source": {
-        "name": "Hugging Face 官方博客"
+        "name": "Google DeepMind 官方博客"
       },
       "links": {
-        "original": "https://huggingface.co/blog/ssh-post-quantum"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
-      "publishedAt": "2026-12-07T16:54:29+00:00",
-      "source": {
-        "name": "GitHub AI & ML 官方博客"
-      },
-      "links": {
-        "original": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+        "original": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
       },
       "category": "industry"
     }
   ],
-  "errors": [
-    "Google DeepMind 官方博客：ParseError"
-  ],
+  "errors": [],
   "provider": "official-rss"
 }
