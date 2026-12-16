@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-15T20:18:29.280256+00:00",
+  "updated_at": "2026-12-16T12:21:26.752683+00:00",
   "items": [
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+      },
+      "category": "industry"
+    },
     {
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "summary": "",
@@ -14,18 +26,6 @@
       "category": "industry"
     },
     {
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "publishedAt": "2026-12-15T18:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/the-judgement-bubble"
-      },
-      "category": "industry"
-    },
-    {
       "title": "Dynamic Weird Machine Programming",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "publishedAt": "2026-12-15T18:00:00+00:00",
@@ -34,6 +34,18 @@
       },
       "links": {
         "original": "https://openai.com/index/dynamic-weird-machine-programming"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "publishedAt": "2026-12-15T18:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/the-judgement-bubble"
       },
       "category": "industry"
     },
@@ -170,14 +182,14 @@
       "category": "industry"
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "publishedAt": "2026-12-14T00:00:00+00:00",
       "source": {
         "name": "OpenAI 官方新闻"
       },
       "links": {
-        "original": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+        "original": "https://openai.com/business/customer-stories/mixi-codex"
       },
       "category": "industry"
     },
@@ -194,14 +206,14 @@
       "category": "industry"
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "publishedAt": "2026-12-14T00:00:00+00:00",
       "source": {
         "name": "OpenAI 官方新闻"
       },
       "links": {
-        "original": "https://openai.com/business/customer-stories/mixi-codex"
+        "original": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
       },
       "category": "industry"
     },
@@ -346,18 +358,6 @@
       },
       "links": {
         "original": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Phonon TTS now speaks 15 languages",
-      "summary": "",
-      "publishedAt": "2026-12-10T00:00:00+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/phonon-15-languages"
       },
       "category": "industry"
     }
