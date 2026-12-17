@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-16T12:21:26.752683+00:00",
+  "updated_at": "2026-12-17T07:16:22.137155+00:00",
   "items": [
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+      "publishedAt": "2026-12-16T17:31:44+00:00",
+      "source": {
+        "name": "GitHub AI & ML 官方博客"
+      },
+      "links": {
+        "original": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "summary": "",
+      "publishedAt": "2026-12-16T12:20:44+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+      },
+      "category": "industry"
+    },
     {
       "title": "How Deutsche Telekom turns conversation into connection",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
@@ -10,6 +34,30 @@
       },
       "links": {
         "original": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/tokenizers-v1-release"
       },
       "category": "industry"
     },
@@ -182,6 +230,18 @@
       "category": "industry"
     },
     {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+      },
+      "category": "industry"
+    },
+    {
       "title": "How teams across MIXI build software with Codex",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "publishedAt": "2026-12-14T00:00:00+00:00",
@@ -202,18 +262,6 @@
       },
       "links": {
         "original": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "publishedAt": "2026-12-14T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
       },
       "category": "industry"
     },
@@ -310,54 +358,6 @@
       },
       "links": {
         "original": "https://openai.com/index/honoring-human-rights-defenders"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Additional privacy information for Australian users",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "publishedAt": "2026-12-10T12:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/policies/au-privacy-information"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "summary": "",
-      "publishedAt": "2026-12-10T09:18:08+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/qvac/transcribepsy2"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Reconstructing molecular structures with AI",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "publishedAt": "2026-12-10T08:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "GitHub availability report: November 2026",
-      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-      "publishedAt": "2026-12-10T01:36:41+00:00",
-      "source": {
-        "name": "GitHub AI & ML 官方博客"
-      },
-      "links": {
-        "original": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"
       },
       "category": "industry"
     }
