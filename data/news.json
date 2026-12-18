@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026-12-17T07:16:22.137155+00:00",
+  "updated_at": "2026-12-18T06:33:03.635030+00:00",
   "items": [
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "",
+      "publishedAt": "2026-12-18T05:00:13+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+      "publishedAt": "2026-12-17T23:34:10+00:00",
+      "source": {
+        "name": "GitHub AI & ML 官方博客"
+      },
+      "links": {
+        "original": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "",
+      "publishedAt": "2026-12-17T19:24:18+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/allenai/molmo3-vllm"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "",
+      "publishedAt": "2026-12-17T17:52:43+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "publishedAt": "2026-12-17T17:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/global-post-election-report"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/perfectted"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "summary": "",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/smolswarm"
+      },
+      "category": "industry"
+    },
     {
       "title": "How to use evals to make GitHub Copilot more effective",
       "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
@@ -62,14 +158,14 @@
       "category": "industry"
     },
     {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary": "",
-      "publishedAt": "2026-12-15T18:00:53+00:00",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "publishedAt": "2026-12-15T18:00:00+00:00",
       "source": {
-        "name": "Hugging Face 官方博客"
+        "name": "OpenAI 官方新闻"
       },
       "links": {
-        "original": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+        "original": "https://openai.com/index/the-judgement-bubble"
       },
       "category": "industry"
     },
@@ -82,18 +178,6 @@
       },
       "links": {
         "original": "https://openai.com/index/dynamic-weird-machine-programming"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "publishedAt": "2026-12-15T18:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/the-judgement-bubble"
       },
       "category": "industry"
     },
@@ -230,18 +314,6 @@
       "category": "industry"
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "publishedAt": "2026-12-14T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
-      },
-      "category": "industry"
-    },
-    {
       "title": "How teams across MIXI build software with Codex",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "publishedAt": "2026-12-14T00:00:00+00:00",
@@ -266,6 +338,18 @@
       "category": "industry"
     },
     {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+      },
+      "category": "industry"
+    },
+    {
       "title": "Introducing GPT‑6.3 Astra",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "publishedAt": "2026-12-11T19:00:00+00:00",
@@ -274,90 +358,6 @@
       },
       "links": {
         "original": "https://openai.com/index/introducing-gpt-6-3-astra"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "publishedAt": "2026-12-11T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "summary": "",
-      "publishedAt": "2026-12-11T00:00:00+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/training-swarms-part-2"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "summary": "",
-      "publishedAt": "2026-12-11T00:00:00+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/hf-s3ream"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Update on the May 2026 GitHub security incident",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
-      "publishedAt": "2026-12-10T22:01:44+00:00",
-      "source": {
-        "name": "GitHub AI & ML 官方博客"
-      },
-      "links": {
-        "original": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "summary": "",
-      "publishedAt": "2026-12-10T15:05:52+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/allenai/google-cloud-neurips"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Investing in San Francisco",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "publishedAt": "2026-12-10T15:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/investing-in-san-francisco-housing"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Honoring human rights defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "publishedAt": "2026-12-10T14:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/honoring-human-rights-defenders"
       },
       "category": "industry"
     }
