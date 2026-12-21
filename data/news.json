@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:16:36.573371+00:00",
+  "updated_at": "2026-12-21T07:15:00.909545+00:00",
   "items": [
     {
       "title": "Adding custom CodeQL queries to Code Scanning",
@@ -206,6 +206,18 @@
       "category": "industry"
     },
     {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "",
+      "publishedAt": "2026-12-16T20:03:38+00:00",
+      "source": {
+        "name": "Google DeepMind 官方博客"
+      },
+      "links": {
+        "original": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      },
+      "category": "industry"
+    },
+    {
       "title": "How to use evals to make GitHub Copilot more effective",
       "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
       "publishedAt": "2026-12-16T17:31:44+00:00",
@@ -214,6 +226,18 @@
       },
       "links": {
         "original": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:00:35+00:00",
+      "source": {
+        "name": "Google DeepMind 官方博客"
+      },
+      "links": {
+        "original": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
       },
       "category": "industry"
     },
@@ -266,6 +290,18 @@
       "category": "industry"
     },
     {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "summary": "",
+      "publishedAt": "2026-12-15T18:01:30+00:00",
+      "source": {
+        "name": "Google DeepMind 官方博客"
+      },
+      "links": {
+        "original": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+      },
+      "category": "industry"
+    },
+    {
       "title": "Dynamic Weird Machine Programming",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "publishedAt": "2026-12-15T18:00:00+00:00",
@@ -286,6 +322,18 @@
       },
       "links": {
         "original": "https://openai.com/index/the-judgement-bubble"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "",
+      "publishedAt": "2026-12-15T17:53:30+00:00",
+      "source": {
+        "name": "Google DeepMind 官方博客"
+      },
+      "links": {
+        "original": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
       },
       "category": "industry"
     },
@@ -312,58 +360,8 @@
         "original": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
       },
       "category": "industry"
-    },
-    {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "summary": "",
-      "publishedAt": "2026-12-15T15:13:08+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/ibm-research/rad-tfm"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "publishedAt": "2026-12-15T08:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/business/customer-stories/meesho-code-review-codex"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "publishedAt": "2026-12-15T06:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/enterprise-ai-in-2027"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "summary": "",
-      "publishedAt": "2026-12-15T00:00:00+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/diffusersjs"
-      },
-      "category": "industry"
     }
   ],
-  "errors": [
-    "Google DeepMind 官方博客：ParseError"
-  ],
+  "errors": [],
   "provider": "official-rss"
 }
