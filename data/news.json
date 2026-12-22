@@ -1,6 +1,114 @@
 {
-  "updated_at": "2026-12-21T07:15:00.909545+00:00",
+  "updated_at": "2026-12-22T07:31:09.285950+00:00",
   "items": [
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "",
+      "publishedAt": "2026-12-21T18:12:39+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Highlights from Git 2.98",
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+      "publishedAt": "2026-12-21T17:30:16+00:00",
+      "source": {
+        "name": "GitHub AI & ML 官方博客"
+      },
+      "links": {
+        "original": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "",
+      "publishedAt": "2026-12-21T17:08:49+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "publishedAt": "2026-12-21T16:00:00+00:00",
+      "source": {
+        "name": "GitHub AI & ML 官方博客"
+      },
+      "links": {
+        "original": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/voyager"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "publishedAt": "2026-12-21T06:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/gpt-ada-physics"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "The next generation of game development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "publishedAt": "2026-12-21T05:44:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/next-generation-game-development"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "publishedAt": "2026-12-21T00:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "publishedAt": "2026-12-21T00:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      },
+      "category": "industry"
+    },
     {
       "title": "Adding custom CodeQL queries to Code Scanning",
       "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
@@ -50,26 +158,14 @@
       "category": "industry"
     },
     {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "summary": "",
-      "publishedAt": "2026-12-18T05:00:13+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "publishedAt": "2026-12-18T00:00:00+00:00",
       "source": {
         "name": "OpenAI 官方新闻"
       },
       "links": {
-        "original": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+        "original": "https://openai.com/index/faster-inference-with-etched"
       },
       "category": "industry"
     },
@@ -86,6 +182,18 @@
       "category": "industry"
     },
     {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+      },
+      "category": "industry"
+    },
+    {
       "title": "Market beyond your means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "publishedAt": "2026-12-18T00:00:00+00:00",
@@ -94,18 +202,6 @@
       },
       "links": {
         "original": "https://openai.com/index/market-beyond-your-means"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "publishedAt": "2026-12-18T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/faster-inference-with-etched"
       },
       "category": "industry"
     },
@@ -206,18 +302,6 @@
       "category": "industry"
     },
     {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "",
-      "publishedAt": "2026-12-16T20:03:38+00:00",
-      "source": {
-        "name": "Google DeepMind 官方博客"
-      },
-      "links": {
-        "original": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
-      },
-      "category": "industry"
-    },
-    {
       "title": "How to use evals to make GitHub Copilot more effective",
       "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
       "publishedAt": "2026-12-16T17:31:44+00:00",
@@ -226,18 +310,6 @@
       },
       "links": {
         "original": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "",
-      "publishedAt": "2026-12-16T16:00:35+00:00",
-      "source": {
-        "name": "Google DeepMind 官方博客"
-      },
-      "links": {
-        "original": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
       },
       "category": "industry"
     },
@@ -288,80 +360,10 @@
         "original": "https://huggingface.co/blog/tokenizers-v1-release"
       },
       "category": "industry"
-    },
-    {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "summary": "",
-      "publishedAt": "2026-12-15T18:01:30+00:00",
-      "source": {
-        "name": "Google DeepMind 官方博客"
-      },
-      "links": {
-        "original": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "publishedAt": "2026-12-15T18:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/dynamic-weird-machine-programming"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "publishedAt": "2026-12-15T18:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/the-judgement-bubble"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "",
-      "publishedAt": "2026-12-15T17:53:30+00:00",
-      "source": {
-        "name": "Google DeepMind 官方博客"
-      },
-      "links": {
-        "original": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
-      "publishedAt": "2026-12-15T16:00:00+00:00",
-      "source": {
-        "name": "GitHub AI & ML 官方博客"
-      },
-      "links": {
-        "original": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "summary": "",
-      "publishedAt": "2026-12-15T15:47:52+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
-      },
-      "category": "industry"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Google DeepMind 官方博客：ParseError"
+  ],
   "provider": "official-rss"
 }
