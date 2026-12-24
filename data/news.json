@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-23T07:13:27.380884+00:00",
+  "updated_at": "2026-12-24T07:25:19.090915+00:00",
   "items": [
+    {
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/animating-worlds"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "source": {
+        "name": "OpenAI 官方新闻"
+      },
+      "links": {
+        "original": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      },
+      "category": "industry"
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
@@ -22,6 +46,18 @@
       },
       "links": {
         "original": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "publishedAt": "2026-12-22T14:02:46+00:00",
+      "source": {
+        "name": "Google DeepMind 官方博客"
+      },
+      "links": {
+        "original": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
       },
       "category": "industry"
     },
@@ -206,14 +242,14 @@
       "category": "industry"
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "publishedAt": "2026-12-18T00:00:00+00:00",
       "source": {
         "name": "OpenAI 官方新闻"
       },
       "links": {
-        "original": "https://openai.com/index/faster-inference-with-etched"
+        "original": "https://openai.com/business/customer-stories/qodo"
       },
       "category": "industry"
     },
@@ -242,14 +278,14 @@
       "category": "industry"
     },
     {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "publishedAt": "2026-12-18T00:00:00+00:00",
       "source": {
         "name": "OpenAI 官方新闻"
       },
       "links": {
-        "original": "https://openai.com/business/customer-stories/qodo"
+        "original": "https://openai.com/index/faster-inference-with-etched"
       },
       "category": "industry"
     },
@@ -312,58 +348,8 @@
         "original": "https://openai.com/index/global-post-election-report"
       },
       "category": "industry"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/business/customer-stories/perfectted"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "summary": "",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "summary": "",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "source": {
-        "name": "Hugging Face 官方博客"
-      },
-      "links": {
-        "original": "https://huggingface.co/blog/smolswarm"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
-      "publishedAt": "2026-12-16T17:31:44+00:00",
-      "source": {
-        "name": "GitHub AI & ML 官方博客"
-      },
-      "links": {
-        "original": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
-      },
-      "category": "industry"
     }
   ],
-  "errors": [
-    "Google DeepMind 官方博客：ParseError"
-  ],
+  "errors": [],
   "provider": "official-rss"
 }
