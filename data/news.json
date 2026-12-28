@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:11:29.312651+00:00",
+  "updated_at": "2026-12-28T08:04:55.530999+00:00",
   "items": [
     {
       "title": "Animating worlds",
@@ -130,54 +130,6 @@
       },
       "links": {
         "original": "https://openai.com/index/voyager"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "publishedAt": "2026-12-21T06:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/gpt-ada-physics"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "The next generation of game development",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "publishedAt": "2026-12-21T05:44:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/next-generation-game-development"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "publishedAt": "2026-12-21T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "publishedAt": "2026-12-21T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/introducing-gpt-6-2-cyber"
       },
       "category": "industry"
     }
