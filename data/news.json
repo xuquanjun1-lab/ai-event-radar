@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-29T08:19:01.264431+00:00",
+  "updated_at": "2026-12-30T07:53:28.112024+00:00",
   "items": [
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "source": {
+        "name": "GitHub AI & ML 官方博客"
+      },
+      "links": {
+        "original": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+      },
+      "category": "industry"
+    },
     {
       "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
       "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
@@ -10,66 +22,6 @@
       },
       "links": {
         "original": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "Animating worlds",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "publishedAt": "2026-12-23T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/animating-worlds"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "A Sonnet for Another Machine",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "publishedAt": "2026-12-23T00:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/surprising-agent-behavior-in-eim1"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "publishedAt": "2026-12-22T19:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/chatgpt-financial-services-updates"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "What if your data analytics agent can learn in between requests?",
-      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
-      "publishedAt": "2026-12-22T16:00:00+00:00",
-      "source": {
-        "name": "GitHub AI & ML 官方博客"
-      },
-      "links": {
-        "original": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
-      },
-      "category": "industry"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "publishedAt": "2026-12-22T12:00:00+00:00",
-      "source": {
-        "name": "OpenAI 官方新闻"
-      },
-      "links": {
-        "original": "https://openai.com/index/openai-safety-cases-update"
       },
       "category": "industry"
     }
