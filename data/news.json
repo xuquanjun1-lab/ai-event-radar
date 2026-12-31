@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-30T07:53:28.112024+00:00",
+  "updated_at": "2026-12-31T07:56:42.536585+00:00",
   "items": [
+    {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "publishedAt": "2026-12-30T16:00:00+00:00",
+      "source": {
+        "name": "GitHub AI & ML 官方博客"
+      },
+      "links": {
+        "original": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+      },
+      "category": "industry"
+    },
     {
       "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
@@ -24,10 +36,20 @@
         "original": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
       },
       "category": "industry"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "publishedAt": "2026-12-27T14:50:31+00:00",
+      "source": {
+        "name": "Google DeepMind 官方博客"
+      },
+      "links": {
+        "original": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      "category": "industry"
     }
   ],
-  "errors": [
-    "Google DeepMind 官方博客：ParseError"
-  ],
+  "errors": [],
   "provider": "official-rss"
 }
