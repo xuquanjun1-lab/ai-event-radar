@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:56:42.536585+00:00",
+  "updated_at": "2027-01-01T08:15:46.306412+00:00",
   "items": [
     {
       "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
@@ -10,6 +10,18 @@
       },
       "links": {
         "original": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+      },
+      "category": "industry"
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "publishedAt": "2026-12-30T00:00:00+00:00",
+      "source": {
+        "name": "Hugging Face 官方博客"
+      },
+      "links": {
+        "original": "https://huggingface.co/blog/agentic-resource-discovery"
       },
       "category": "industry"
     },
@@ -36,20 +48,10 @@
         "original": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
       },
       "category": "industry"
-    },
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "",
-      "publishedAt": "2026-12-27T14:50:31+00:00",
-      "source": {
-        "name": "Google DeepMind 官方博客"
-      },
-      "links": {
-        "original": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-      },
-      "category": "industry"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Google DeepMind 官方博客：ParseError"
+  ],
   "provider": "official-rss"
 }
